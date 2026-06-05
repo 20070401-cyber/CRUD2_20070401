@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CAAA177-C551-437F-AF00-B175BF331DEE}|CRUD2_20070401\\CRUD2_20070401.csproj|C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\crud2_20070401\\materia.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7CAAA177-C551-437F-AF00-B175BF331DEE}|CRUD2_20070401\\CRUD2_20070401.csproj|solutionrelative:crud2_20070401\\materia.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CAAA177-C551-437F-AF00-B175BF331DEE}|CRUD2_20070401\\CRUD2_20070401.csproj|C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\crud2_20070401\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7CAAA177-C551-437F-AF00-B175BF331DEE}|CRUD2_20070401\\CRUD2_20070401.csproj|solutionrelative:crud2_20070401\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CAAA177-C551-437F-AF00-B175BF331DEE}|CRUD2_20070401\\CRUD2_20070401.csproj|c:\\users\\mineducyt\\downloads\\3ds\\arcides\\practica6_asp webform\\crud2_20070401\\crud2_20070401\\alumno.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7CAAA177-C551-437F-AF00-B175BF331DEE}|CRUD2_20070401\\CRUD2_20070401.csproj|solutionrelative:crud2_20070401\\alumno.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CAAA177-C551-437F-AF00-B175BF331DEE}|CRUD2_20070401\\CRUD2_20070401.csproj|C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\crud2_20070401\\alumno.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CAAA177-C551-437F-AF00-B175BF331DEE}|CRUD2_20070401\\CRUD2_20070401.csproj|solutionrelative:crud2_20070401\\alumno.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CAAA177-C551-437F-AF00-B175BF331DEE}|CRUD2_20070401\\CRUD2_20070401.csproj|C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\crud2_20070401\\materia.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CAAA177-C551-437F-AF00-B175BF331DEE}|CRUD2_20070401\\CRUD2_20070401.csproj|solutionrelative:crud2_20070401\\materia.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Materia.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\CRUD2_20070401\\Materia.aspx.cs",
+              "RelativeDocumentMoniker": "CRUD2_20070401\\Materia.aspx.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\CRUD2_20070401\\Materia.aspx.cs",
+              "RelativeToolTip": "CRUD2_20070401\\Materia.aspx.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAowEEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T04:56:35.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Alumno.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\CRUD2_20070401\\Alumno.aspx.cs",
+              "RelativeDocumentMoniker": "CRUD2_20070401\\Alumno.aspx.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\CRUD2_20070401\\Alumno.aspx.cs",
+              "RelativeToolTip": "CRUD2_20070401\\Alumno.aspx.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABsAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T03:29:12.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Materia.aspx",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\CRUD2_20070401\\Materia.aspx",
+              "RelativeDocumentMoniker": "CRUD2_20070401\\Materia.aspx",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\CRUD2_20070401\\Materia.aspx",
+              "RelativeToolTip": "CRUD2_20070401\\Materia.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-04T02:11:58.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\CRUD2_20070401\\Web.config",
+              "RelativeDocumentMoniker": "CRUD2_20070401\\Web.config",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\CRUD2_20070401\\Web.config",
+              "RelativeToolTip": "CRUD2_20070401\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-04T01:03:06.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Alumno.aspx",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\CRUD2_20070401\\Alumno.aspx",
+              "RelativeDocumentMoniker": "CRUD2_20070401\\Alumno.aspx",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Downloads\\3DS\\ARCIDES\\PRACTICA6_ASP WEBFORM\\CRUD2_20070401\\CRUD2_20070401\\Alumno.aspx",
+              "RelativeToolTip": "CRUD2_20070401\\Alumno.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-03T15:38:11.751Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
